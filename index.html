@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PandaSave — Save smart. Grow happy.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- =============================================================
+     DESKTOP BACKDROP
+     ============================================================= -->
+<div class="backdrop">
+  <div class="bg-shape bg-shape-1"></div>
+  <div class="bg-shape bg-shape-2"></div>
+  <div class="bg-shape bg-shape-3"></div>
+
+  <div class="desktop-info">
+    <div class="logo-row">
+      <div class="logo-mark">🐼</div>
+      <div class="logo-text">PandaSave</div>
+    </div>
+    <h1 class="tagline">Save smart.<br><span>Grow happy.</span></h1>
+    <p class="blurb">A playful money app where kids grow their bamboo savings, crush real-life quests, and level up their panda.</p>
+    <div class="feature-list">
+      <div class="feature"><span>🌱</span> Saving goals that grow like bamboo</div>
+      <div class="feature"><span>🪙</span> Earn coins through real chores</div>
+      <div class="feature"><span>🎮</span> Mini-games that teach money smarts</div>
+      <div class="feature"><span>👨‍👩‍👧</span> Parent dashboard for peace of mind</div>
+    </div>
+  </div>
+
+  <!-- =============================================================
+       PHONE FRAME
+       ============================================================= -->
+  <div class="phone">
+    <div class="phone-notch"></div>
+    <div class="phone-screen">
+
+      <!-- Status bar -->
+      <div class="statusbar">
+        <span id="statusbar-time">9:41</span>
+        <span class="statusbar-right">
+          <svg width="18" height="10" viewBox="0 0 18 10"><path fill="currentColor" d="M1 6l2-2 2 2 2-4 2 4 2-2 2 2 2-4 2 4"/></svg>
+          <svg width="15" height="11" viewBox="0 0 15 11"><path fill="currentColor" d="M7.5 2c2 0 3.8.8 5.2 2l1-1.2C12 1.1 9.8.3 7.5.3S3 1.1 1.3 2.8l1 1.2C3.7 2.8 5.5 2 7.5 2z"/></svg>
+          <div class="battery"></div>
+        </span>
+      </div>
+
+      <!-- Scrollable screen container -->
+      <div id="screen" class="screen-container"></div>
+
+      <!-- Bottom nav -->
+      <nav class="tabbar" id="tabbar"></nav>
+
+      <!-- Toast -->
+      <div id="toast" class="toast"></div>
+
+      <!-- Confetti layer -->
+      <div id="confetti" class="confetti-layer"></div>
+    </div>
+  </div>
+</div>
+
+<!-- SVG sprite: panda mascot, coin jar, bamboo -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <radialGradient id="pgrad" cx="50%" cy="40%">
+      <stop offset="0%" stop-color="#fff"/>
+      <stop offset="100%" stop-color="#f1f3ef"/>
+    </radialGradient>
+    <radialGradient id="cheek" cx="50%" cy="50%">
+      <stop offset="0%" stop-color="#FFB5C5" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#FFB5C5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
+
+<script src="app.js"></script>
+</body>
+</html>
